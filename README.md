@@ -5,7 +5,6 @@ To implement Continuous Integration (CI) using Jenkins by connecting a GitHub re
 
 ## Project Details
 - **Project:** Flask Task Manager
-- **GitHub Repository:** [GITEXP-01](https://github.com/varshamaralingannavar-bot/GITEXP-01)
 - **Jenkins Job:** Flask-Task-Manager-Build
 - **Build Tool:** Jenkins Freestyle Project
 - **Testing Framework:** Pytest
